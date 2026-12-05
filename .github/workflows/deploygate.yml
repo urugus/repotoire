@@ -56,7 +56,7 @@ jobs:
         run: flutter build apk --debug
 
       - name: Upload to DeployGate
-        uses: DeployGate/deploygate-upload-github-action@35490fcb3220c7f73f0e66e57441c5dbeab43c12 # v1.1.2
+        uses: DeployGate/deploygate-upload-github-action@f200e4fa9be5acbb7ce448578106208fb1a0a595 # v1.1.3
         with:
           api_token: ${{ secrets.DEPLOYGATE_API_TOKEN }}
           owner_name: ${{ secrets.DEPLOYGATE_OWNER_NAME }}
